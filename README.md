@@ -7,7 +7,7 @@ Predicting house sale prices in Ames, Iowa using linear regression. The project 
 - Source used: Hugging Face mirror of the original data (`cloderic/ames_iowa_housing`).
 - Paper: De Cock, D. (2011). *Ames, Iowa: Alternative to the Boston Housing Data as an End of Semester Regression Project.* Journal of Statistics Education, 19(3).
 - **Size:** 2930 rows × 82 columns
-- **Target variable:** `sale_price`
+- **Target variable:** `saleprice`
 - The Boston Housing dataset was deliberately not used (removed from scikit-learn over ethical concerns).
 
 ## Setup
@@ -31,7 +31,7 @@ reports/          written documentation for each step
 
 ## Progress
 - [x] Step 1: Problem framing & dataset selection → [report](reports/step_01_dataset_selection.md)
-- [ ] Step 2: Exploratory data analysis
+- [x] Step 2: Exploratory data analysis → [report](reports/step_02_eda.md)
 - [ ] Step 3: Handling missing values
 - [ ] Step 4: Feature engineering & encoding
 - [ ] Step 5: Feature scaling
