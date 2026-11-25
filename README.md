@@ -33,7 +33,7 @@ reports/          written documentation for each step
 - [x] Step 1: Problem framing & dataset selection → [report](reports/step_01_dataset_selection.md)
 - [x] Step 2: Exploratory data analysis → [report](reports/step_02_eda.md)
 - [x] Step 3: Handling missing values → [report](reports/step_03_missing_values.md)
-- [ ] Step 4: Feature engineering & encoding
+- [x] Step 4: Feature engineering & encoding → [report](reports/step_04_feature_engineering.md)
 - [ ] Step 5: Feature scaling
 - [ ] Step 6: Train/test split
 - [ ] Step 7: Model training
