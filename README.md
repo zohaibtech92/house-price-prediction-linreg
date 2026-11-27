@@ -35,7 +35,7 @@ reports/          written documentation for each step
 - [x] Step 3: Handling missing values → [report](reports/step_03_missing_values.md)
 - [x] Step 4: Feature engineering & encoding → [report](reports/step_04_feature_engineering.md)
 - [x] Step 5: Feature scaling → [report](reports/step_05_scaling.md)
-- [ ] Step 6: Train/test split
+- [x] Step 6: Train/test split → [report](reports/step_06_pipeline.md)
 - [ ] Step 7: Model training
 - [ ] Step 8: Interpreting coefficients
 - [ ] Step 9: Model evaluation
