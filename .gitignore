@@ -15,3 +15,6 @@ data/processed/*
 # OS / editor
 .DS_Store
 .vscode/
+
+# Trained models (regenerate with python src/train.py)
+models/
