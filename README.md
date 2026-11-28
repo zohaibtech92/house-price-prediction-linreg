@@ -37,7 +37,7 @@ reports/          written documentation for each step
 - [x] Step 5: Feature scaling → [report](reports/step_05_scaling.md)
 - [x] Step 6: Train/test split → [report](reports/step_06_pipeline.md)
 - [x] Step 7: Model training → [report](reports/step_07_training.md)
-- [ ] Step 8: Interpreting coefficients
+- [x] Step 8: Interpreting coefficients → [report](reports/step_08_interpretation.md)
 - [ ] Step 9: Model evaluation
 - [ ] Step 10: Residual analysis
 - [ ] Step 11: Final write-up
