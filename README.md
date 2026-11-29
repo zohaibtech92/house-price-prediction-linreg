@@ -39,7 +39,7 @@ reports/          written documentation for each step
 - [x] Step 7: Model training → [report](reports/step_07_training.md)
 - [x] Step 8: Interpreting coefficients → [report](reports/step_08_interpretation.md)
 - [x] Step 9: Model evaluation → [report](reports/step_09_evaluation.md)
-- [ ] Step 10: Residual analysis
+- [x] Step 10: Residual analysis → [report](reports/step_10_residuals.md)
 - [ ] Step 11: Final write-up
 
 ## Status
